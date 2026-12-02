@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c35">
+  <title>MEDICARE CPA | ALIXO BPO SMC PVT</title>
+  <style>
+    :root{color-scheme:light;--ink:#17152f;--muted:#77758d;--line:rgba(42,35,83,.15);--purple:#5945ec;--blue:#258de9;--green:#10b98b;--red:#d94d5b}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:24px 5.8%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:radial-gradient(ellipse at 4% 0%,#e7ddff 0,transparent 43%),radial-gradient(ellipse at 100% 100%,#c9f0ff 0,transparent 44%),#faf9ff}
+    .page{max-width:1380px;margin:0 auto}.topbar{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:0 0 28px}.brand-name,.eyebrow,.field-label,.status-label,.footer{font-size:11px;font-weight:800;letter-spacing:2px}.brand-name{color:#242044}.brand-name span{color:#9995ae;font-weight:600}.availability-tag{display:flex;align-items:center;gap:9px;color:#66647c;font-size:11px;font-weight:800;letter-spacing:1.8px}.dot{width:9px;height:9px;border-radius:50%;background:#11b98d;box-shadow:0 0 0 5px rgba(17,185,141,.12)}
+    .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end;padding:0 0 20px;border-bottom:1px solid var(--line)}h1{margin:0;font-size:clamp(48px,7vw,72px);line-height:1;letter-spacing:-4px;font-weight:850}.gradient{background:linear-gradient(100deg,#5945ec 12%,#258de9 88%);-webkit-background-clip:text;background-clip:text;color:transparent}.intro{max-width:390px;margin:0 0 2px;color:#66647c;font-size:14px;line-height:1.55}.intro strong{color:#242044}
+    .workspace{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;padding:28px 0 38px}.form-side{padding-right:22px;border-right:1px solid var(--line)}form{max-width:720px}.field{margin:0 0 22px}.field-top{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:10px}.field-label{color:#9995ae;font-size:10px;letter-spacing:1.5px}input{width:100%;height:64px;border:0;border-bottom:2px solid rgba(50,43,89,.22);border-radius:0;background:transparent;outline:none;color:var(--ink);font:700 30px/1.2 Inter,ui-sans-serif,system-ui,sans-serif;padding:5px 2px;transition:border-color .2s}input::placeholder{color:#c8c4d8;font-weight:750}input:focus{border-color:var(--purple)}input[type=text]{font-size:24px}.hint{color:#8b86a6;font-size:11px;font-weight:700}
+    .autoping{display:flex;align-items:center;flex-wrap:wrap;gap:13px;margin:25px 0 10px;padding:17px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.switch-wrap{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800}.switch{position:relative;width:45px;height:25px;border:0;border-radius:30px;background:#c8c5d6;cursor:pointer;padding:0;transition:background .2s}.switch:after{content:"";position:absolute;top:3px;left:3px;width:19px;height:19px;border-radius:50%;background:#fff;transition:transform .2s}.switch[aria-pressed=true]{background:var(--purple)}.switch[aria-pressed=true]:after{transform:translateX(20px)}.every{color:#9995ae;font-size:11px;margin-left:7px}.intervals{display:flex;gap:7px}.interval{border:0;border-radius:30px;padding:7px 12px;background:transparent;color:#56516f;font:700 12px Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer}.interval.active{background:#eeeaff;color:var(--purple)}.auto-note{width:100%;margin:0;color:#8c88a2;font-size:11px}
+    .actions{display:flex;align-items:center;gap:25px;margin-top:24px}.submit-btn{min-width:220px;min-height:58px;border:0;border-radius:15px;padding:15px 25px;background:linear-gradient(110deg,#5945ec,#7049f5);color:white;font:800 15px Inter,ui-sans-serif,system-ui,sans-serif;box-shadow:0 12px 25px rgba(89,69,236,.2);cursor:pointer;transition:transform .15s,filter .15s}.submit-btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.submit-btn:disabled{opacity:.65;cursor:wait;transform:none}.stop-btn{border:0;border-bottom:1px solid #aaa5bf;padding:8px 0;background:none;color:#68627e;font:800 11px Inter,ui-sans-serif,system-ui,sans-serif;letter-spacing:1.4px;cursor:pointer}.stop-btn:disabled{opacity:.35;cursor:not-allowed}#message{min-height:20px;margin-top:16px;color:#77758d;font-size:12px;overflow-wrap:anywhere}
+    .status-side{padding:0 0 10px}.status-label{display:flex;align-items:center;gap:10px;color:#9995ae;font-size:10px}.status-label:before{content:"";width:8px;height:8px;border-radius:50%;background:#c9c5d9}.status-title{margin:20px 0 10px;font-size:clamp(34px,4vw,52px);line-height:.98;letter-spacing:-2px;font-weight:850}.status-copy{max-width:410px;margin:12px 0 0;color:#77758d;font-size:14px;line-height:1.5}.response-panel{display:none;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}.response-panel.visible{display:block}.response-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px;font-size:12px;font-weight:850}.response-heading span:first-child{letter-spacing:1.2px}.response-status{padding:6px 10px;border-radius:30px;background:#eeeaf8;color:#69627e;font-size:10px;letter-spacing:.6px}.response-status.success{background:#e1f8f0;color:#087d68}.response-status.error{background:#fff0f1;color:#bd3832}.did-card{display:none;margin:0 0 16px;padding:18px 20px;border:1px solid #b9eadc;border-radius:14px;background:linear-gradient(120deg,#effff9,#f6fffd)}.did-card.visible{display:block}.did-label{margin:0 0 8px;color:#438477;font-size:10px;font-weight:850;letter-spacing:1.4px}.did-row{display:flex;align-items:center;justify-content:space-between;gap:14px}#didValue{min-width:0;color:#075e54;font-size:clamp(23px,3vw,32px);font-weight:850;overflow-wrap:anywhere}#copyDidBtn{flex:0 0 auto;border:0;border-radius:9px;padding:11px 15px;background:#211b49;color:white;font:750 12px Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer}.did-note{margin:8px 0 0;color:#648d85;font-size:11px}.response-caption{margin:0 0 8px;color:#8b86a6;font-size:10px;font-weight:800;letter-spacing:1.2px}#responseBody{margin:0;max-height:260px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:10px;padding:14px;background:#17152f;color:#e4e1f5;font:11px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace}.footer{display:flex;justify-content:space-between;gap:15px;padding:18px 0 0;border-top:1px solid var(--line);color:#9995ae;font-size:10px;letter-spacing:1.3px}
+    @media(max-width:760px){body{padding:20px 6%}.topbar{padding-bottom:25px}.hero{grid-template-columns:1fr;gap:16px}h1{font-size:clamp(45px,12vw,66px);letter-spacing:-2.8px}.intro{max-width:560px}.workspace{grid-template-columns:1fr;gap:26px;padding-top:25px}.form-side{padding:0 0 26px;border-right:0;border-bottom:1px solid var(--line)}.status-title{margin-top:14px}.footer{font-size:9px}}@media(max-width:480px){.topbar{align-items:flex-start}.availability-tag{font-size:9px;letter-spacing:1px}.field input{height:58px;font-size:26px}.actions{align-items:flex-start;flex-direction:column;gap:15px}.submit-btn{width:100%}.did-row{align-items:stretch;flex-direction:column}#copyDidBtn{width:100%}.footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="topbar">
+      <div class="brand-name">ALIXO BPO <span>SMC PVT</span></div>
+      <div class="availability-tag"><span class="dot"></span> BUYER AVAILABILITY CHECK</div>
+    </div>
+    <section class="hero">
+      <h1>Medicare <span class="gradient">CPA</span></h1>
+      <p class="intro">Enter the caller's details and ping. When a buyer is <strong>available</strong>, the result will appear here. Turn on <strong>Auto ping</strong> to keep checking.</p>
+    </section>
+    <section class="workspace">
+      <div class="form-side">
+        <form id="leadForm">
+          <div class="field">
+            <div class="field-top"><label class="field-label" for="caller_id">CALLER NUMBER</label><span class="hint">US · 10 digits</span></div>
+            <input id="caller_id" type="tel" inputmode="tel" placeholder="7194451111" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <div class="field-top"><label class="field-label" for="first_name">FIRST NAME</label></div>
+            <input id="first_name" type="text" placeholder="Enter first name" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <div class="field-top"><label class="field-label" for="last_name">LAST NAME</label></div>
+            <input id="last_name" type="text" placeholder="Enter last name" autocomplete="family-name" required>
+          </div>
+          <div class="autoping">
+            <div class="switch-wrap"><button class="switch" id="autoPingToggle" type="button" aria-pressed="false" aria-label="Toggle auto ping"></button><span>Auto ping</span></div>
+            <span class="every">Every</span>
+            <div class="intervals" role="group" aria-label="Auto ping interval">
+              <button class="interval active" type="button" data-seconds="5" aria-pressed="true">5s</button>
+              <button class="interval" type="button" data-seconds="10" aria-pressed="false">10s</button>
+            </div>
+            <p class="auto-note" id="autoPingNote">Off: one availability check when you press Ping buyer. Auto ping stops when a buyer is found or after 5 minutes.</p>
+          </div>
+          <div class="actions">
+            <button class="submit-btn" id="submitBtn" type="submit">Ping buyer</button>
+            <button class="stop-btn" id="stopAutoPing" type="button" disabled>STOP AUTO PING</button>
+          </div>
+          <div id="message" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+      <aside class="status-side">
+        <div class="status-label">STATUS</div>
+        <h2 class="status-title" id="statusTitle">Ready<br><span class="gradient">when you are.</span></h2>
+        <p class="status-copy" id="statusCopy">The answer shows here: transfer now, or no buyer available yet.</p>
+        <section id="responsePanel" class="response-panel" aria-live="polite">
+          <div class="response-heading"><span>TRACKDRIVE RESPONSE</span><span id="responseStatus" class="response-status">WAITING</span></div>
+          <div id="didCard" class="did-card">
+            <p class="did-label">AVAILABLE DID</p>
+            <div class="did-row"><strong id="didValue"></strong><button id="copyDidBtn" type="button">Copy DID</button></div>
+            <p class="did-note" id="copyNote">DID returned successfully by TrackDrive.</p>
+          </div>
+          <p class="response-caption">FULL API RESPONSE</p>
+          <pre id="responseBody">The API response will appear here after submission.</pre>
+        </section>
+      </aside>
+    </section>
+    <footer class="footer"><span>ALIXO BPO SMC PVT · MEDICARE CPA</span><span>REAL-TIME BUYER CHECK</span></footer>
+  </main>
+  <script>
+    const form = document.getElementById("leadForm");
+    const submitButton = document.getElementById("submitBtn");
+    const message = document.getElementById("message");
+    const responsePanel = document.getElementById("responsePanel");
+    const responseStatus = document.getElementById("responseStatus");
+    const responseBody = document.getElementById("responseBody");
+    const didCard = document.getElementById("didCard");
+    const didValue = document.getElementById("didValue");
+    const copyDidButton = document.getElementById("copyDidBtn");
+    const copyNote = document.getElementById("copyNote");
+    const statusTitle = document.getElementById("statusTitle");
+    const statusCopy = document.getElementById("statusCopy");
+    const autoPingToggle = document.getElementById("autoPingToggle");
+    const autoPingNote = document.getElementById("autoPingNote");
+    const stopAutoPing = document.getElementById("stopAutoPing");
+    let currentDid = "", autoPingEnabled = false, autoPingSeconds = 5, pinging = false, stopRequested = false;
+
+    function findValueByKeys(value, wantedKeys, depth = 0) {
+      if (!value || typeof value !== "object" || depth > 8) return null;
+      for (const [key, item] of Object.entries(value)) {
+        if (wantedKeys.includes(key.toLowerCase()) && item !== null && item !== undefined && String(item).trim()) return String(item).trim();
+      }
+      for (const item of Object.values(value)) if (item && typeof item === "object") { const found = findValueByKeys(item, wantedKeys, depth + 1); if (found) return found; }
+      return null;
+    }
+    function hasTrackDriveSuccess(result) {
+      const apiResponse = result && result.trackdriveResponse;
+      if (apiResponse && typeof apiResponse === "object" && apiResponse.success === true) return true;
+      if (result && result.success === true) return true;
+      return Boolean(result && result.ok === true && (!apiResponse || typeof apiResponse !== "object" || !Object.prototype.hasOwnProperty.call(apiResponse, "success")));
+    }
+    function showResponse(data, statusText, isSuccess) {
+      responsePanel.classList.add("visible"); responseStatus.textContent = statusText;
+      responseStatus.className = "response-status " + (isSuccess ? "success" : "error");
+      responseBody.textContent = JSON.stringify(data, null, 2);
+    }
+    function setAutoPing(enabled) {
+      autoPingEnabled = enabled; autoPingToggle.setAttribute("aria-pressed", String(enabled));
+      autoPingNote.textContent = enabled ? `On: checking every ${autoPingSeconds} seconds until a buyer is available (maximum 5 minutes).` : "Off: one availability check when you press Ping buyer. Auto ping stops when a buyer is found or after 5 minutes.";
+    }
+    autoPingToggle.addEventListener("click", () => setAutoPing(!autoPingEnabled));
+    document.querySelectorAll(".interval").forEach(button => button.addEventListener("click", () => {
+      autoPingSeconds = Number(button.dataset.seconds);
+      document.querySelectorAll(".interval").forEach(item => { const active = item === button; item.classList.toggle("active", active); item.setAttribute("aria-pressed", String(active)); });
+      setAutoPing(autoPingEnabled);
+    }));
+    stopAutoPing.addEventListener("click", () => { stopRequested = true; setAutoPing(false); message.textContent = "Auto ping stopped."; });
+
+    copyDidButton.addEventListener("click", async () => {
+      if (!currentDid) return;
+      try {
+        if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(currentDid);
+        else { const temporary = document.createElement("textarea"); temporary.value = currentDid; temporary.style.position = "fixed"; temporary.style.opacity = "0"; document.body.appendChild(temporary); temporary.select(); document.execCommand("copy"); temporary.remove(); }
+        copyDidButton.textContent = "Copied!"; copyNote.textContent = "DID copied to clipboard.";
+      } catch { copyDidButton.textContent = "Copy failed"; copyNote.textContent = "Please select and copy the DID manually."; }
+      setTimeout(() => { copyDidButton.textContent = "Copy DID"; }, 1800);
+    });
+
+    async function pingOnce(data) {
+      const response = await fetch("/api/ping", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+      const raw = await response.text(); let result;
+      try { result = raw ? JSON.parse(raw) : { response: "Empty response body" }; } catch { result = { rawResponse: raw }; }
+      const successful = response.ok && hasTrackDriveSuccess(result);
+      showResponse(result, "HTTP " + response.status + (successful ? " · SUCCESS" : " · FAILED"), successful);
+      if (!successful) {
+        message.style.color = "#bd3832"; message.textContent = result.error || result.detail || "No availability confirmed. Review the API response below.";
+        statusTitle.innerHTML = 'Still <span class="gradient">checking.</span>'; statusCopy.textContent = "No buyer success has been confirmed yet. You can try again or keep auto ping on.";
+        return { successful: false };
+      }
+      const did = findValueByKeys(result.trackdriveResponse || result, ["did", "assigned_did", "destination_did"]);
+      if (did) { currentDid = did; didValue.textContent = did; copyDidButton.textContent = "Copy DID"; copyNote.textContent = "DID returned successfully by TrackDrive."; didCard.classList.add("visible"); }
+      message.style.color = "#087d68"; message.textContent = did ? "Success! DID received from TrackDrive." : "TrackDrive returned success, but no DID field was included in its response.";
+      statusTitle.innerHTML = 'Buyer <span class="gradient">available.</span>'; statusCopy.textContent = did ? "Buyer availability confirmed. Copy the returned DID below." : "TrackDrive confirmed success. No DID value was included in the response.";
+      return { successful: true };
+    }
+    const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+    form.addEventListener("submit", async event => {
+      event.preventDefault(); if (pinging) return;
+      const data = { caller_id: document.getElementById("caller_id").value.trim(), first_name: document.getElementById("first_name").value.trim(), last_name: document.getElementById("last_name").value.trim() };
+      pinging = true; stopRequested = false; submitButton.disabled = true; stopAutoPing.disabled = !autoPingEnabled;
+      didCard.classList.remove("visible"); currentDid = ""; statusTitle.textContent = "Checking..."; statusCopy.textContent = "Sending caller details to TrackDrive.";
+      const started = Date.now(); let attempt = 0;
+      try {
+        do {
+          attempt++; submitButton.textContent = autoPingEnabled ? `Pinging · Attempt ${attempt}` : "Checking availability...";
+          message.style.color = "#77758d"; message.textContent = autoPingEnabled ? `Auto ping active · attempt ${attempt}` : "Submitting caller details securely...";
+          const outcome = await pingOnce(data);
+          if (outcome.successful) setAutoPing(false);
+          if (outcome.successful || !autoPingEnabled || stopRequested || Date.now() - started >= 300000) break;
+          await sleep(autoPingSeconds * 1000);
+        } while (!stopRequested && autoPingEnabled && Date.now() - started < 300000);
+        if (autoPingEnabled && !stopRequested && Date.now() - started >= 300000) message.textContent = "Auto ping reached its 5-minute limit.";
+      } catch (error) {
+        const errorResult = { ok: false, error: error.message || "Something went wrong.", note: "No valid response was received from the local backend." };
+        showResponse(errorResult, "REQUEST ERROR", false); message.style.color = "#bd3832"; message.textContent = error.message || "Something went wrong.";
+        statusTitle.innerHTML = 'Check <span class="gradient">failed.</span>'; statusCopy.textContent = "The request could not be completed. Review the API response below.";
+      } finally {
+        pinging = false; submitButton.disabled = false; submitButton.textContent = "Ping buyer"; stopAutoPing.disabled = true;
+        if (stopRequested || !autoPingEnabled) setAutoPing(false);
+      }
+    });
+  </script>
+</body>
+</html>
